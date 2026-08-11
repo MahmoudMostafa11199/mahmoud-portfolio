@@ -8,6 +8,14 @@ type Props = { currentPage: number };
 export default async function CertificatesList({ currentPage }: Props) {
   const certificates = await getAllCertifications();
 
+  if (!certificates || certificates.length === 0) {
+    return (
+      <p className="text-center text-gray-400 py-8">
+        Unable to load certificates right now.
+      </p>
+    );
+  }
+
   const totalPages = Math.ceil(certificates.length / CERTIFICATE_PAGE_SIZE);
 
   const start = (currentPage - 1) * CERTIFICATE_PAGE_SIZE;
