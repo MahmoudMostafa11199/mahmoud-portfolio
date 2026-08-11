@@ -6,7 +6,7 @@ export const PAGE_LINKS: { label: string; page: string }[] = [
 ];
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_DOMAIN_URL ?? 'https://mahmoud-elshahat-2.vercel.app';
+  process.env.NEXT_PUBLIC_DOMAIN_URL ?? 'https://mahmoud-elshahat.vercel.app';
 
 export const PAGE_SIZE: number = 9;
 export const CERTIFICATE_PAGE_SIZE: number = 10;
