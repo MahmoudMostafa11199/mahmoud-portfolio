@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mahmoud Mostafa — Portfolio
+
+Personal portfolio website built with Next.js, showcasing my projects, skills, experience, and education. Built with a focus on SEO, performance, and a clean, dynamic content pipeline powered by Firebase.
+
+🔗 **Live:** [mahmoud-elshahat.vercel.app](https://mahmoud-elshahat.vercel.app)
+
+## Features
+
+- **Dynamic content** — Projects, Skills, Experience, Education, and Certifications are all pulled from Firebase/Firestore (same source as my [admin dashboard](#))
+- **SEO-optimized** — Per-page metadata, Open Graph/Twitter cards, dynamic `sitemap.xml` and `robots.txt`
+- **ISR (Incremental Static Regeneration)** — Pages are statically generated and revalidate on a schedule, keeping things fast while staying up to date
+- **Dark/Light mode** toggle
+- **Responsive design** with mobile-first layout
+- **Contact form** with spam protection (honeypot field) and Telegram delivery
+- **Skeleton loading states** and scroll-triggered animations (Framer Motion)
+- **Graceful error handling** — Firebase fetch failures degrade gracefully with fallback UI instead of crashing pages
+
+## Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Database:** Firebase / Firestore
+- **Animations:** Framer Motion
+- **Deployment:** Vercel
+
+## Pages
+
+- `/` — Home (Hero, Featured Projects, Experience/Education timeline, Skills preview, Contact CTA)
+- `/about` — Story, Education, Experience, Certifications
+- `/projects` — Filterable project listing
+- `/projects/[projectId]` — Project details
+- `/skills` — Full skills breakdown by category
+- `/contact` — Contact form + direct contact info
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# install dependencies
+npm install
+
+# run the dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create a `.env.local` file with:
 
-## Learn More
+```
+NEXT_PUBLIC_DOMAIN_URL=
+# Firebase config
+NEXT_PUBLIC_FIREBASE_API_KEY=
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=
+# Telegram (contact form)
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=
+```
 
-To learn more about Next.js, take a look at the following resources:
+## License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Personal project — feel free to explore the code for inspiration.
